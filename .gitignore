@@ -1,3 +1,14 @@
+# environment variables
+
+# node modules
 node_modules
 npm-debug.log
-.env
+
+# logs
+logs
+*.log
+
+# temp files
+temp
+*.temp
+config.bat
